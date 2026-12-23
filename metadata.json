@@ -1,0 +1,6 @@
+{
+  "name": "Plate Check",
+  "description": "Photograph your meals for instant calorie, protein, and micronutrient breakdowns, health warnings, meal ratings out of 10, weight-goal meal plans (veg/non-veg), and AI nutrition coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
